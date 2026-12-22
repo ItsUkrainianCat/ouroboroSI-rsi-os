@@ -1,0 +1,31 @@
+# Secrets & tokens — NEVER commit (global ~/.metaharness/ must stay outside repo)
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+.obsidian/plugins/obsidian-brain/data.json
+.metaharness/
+CLAUDE.local.md
+
+# Isolated evaluator / held-out sets — MUST remain outside repo
+eval-isolated/
+*.heldout.jsonl
+
+# Runtime stores & large artifacts
+*.rvf
+*.rvf.wal
+.swarm/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+target/
+node_modules/
+.lake/
+__pycache__/
+*.so
+*.asc
+*.bin
+
+# Enforce dependency-free leaf crate hygiene (mirroring ruvnet/RuView wifi-veil)
+crates/wifi-veil-sim/Cargo.lock

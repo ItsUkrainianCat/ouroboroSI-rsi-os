@@ -1,0 +1,10 @@
+ouroboroSI-rsi-os
+Copyright 2026 Dominic Saveski / Ninth Substrate
+
+This product includes specifications and documentation prepared for the
+ouroboros-rsi-os design. Companion research concepts are adapted from
+FORGE-RLM (https://github.com/ItsUkrainianCat/FORGE-RLM), which is a
+separate MIT-licensed project. FORGE-RLM source code is not vendored here.
+
+Third-party names (Lean, vLLM, SGLang, MetaHarness, and others) remain
+the property of their respective owners.

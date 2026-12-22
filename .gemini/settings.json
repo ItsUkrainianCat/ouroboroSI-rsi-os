@@ -1,0 +1,11 @@
+{
+  "context": {
+    "fileName": ["AGENTS.md", "GEMINI.md"]
+  },
+  "mcp": {
+    "ruvector-brain": {
+      "url": "http://127.0.0.1:9876"
+    }
+  }
+}
+

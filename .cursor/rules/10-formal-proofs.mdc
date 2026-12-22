@@ -1,0 +1,7 @@
+---
+description: Lean 4 v4.32.0 formal proof, Aeneas extraction, and Rust safety rules
+globs: ["lean/**/*", "crates/**/*"]
+alwaysApply: false
+---
+Run `lake build --wfail` in `lean/` or `cargo clippy -- -D warnings && cargo test` in Rust crates. Never add `sorry`, `admit`, `native_decide`, or unreviewed `axiom`. Verify reachable axioms and note the 5 Lean trust assumptions (intent, model fidelity, translation fidelity, axiom completeness, kernel/runtime soundness) in review summaries.
+

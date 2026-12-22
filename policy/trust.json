@@ -1,0 +1,38 @@
+{
+  "$comment": "PROPOSED SCHEMA — original notebook trust.json could not be read; requires human-intent signature to edit.",
+  "schema_version": 1,
+  "provenance": "PROPOSED",
+  "default_effect": "deny",
+  "tiers": {
+    "autonomous_shadow": {
+      "allow_ring2_shadow_write": true,
+      "allow_ring0_live_swap": false,
+      "allow_network_egress": false,
+      "sandbox_min": "firecracker"
+    },
+    "gated_ring1_memory": {
+      "allow_vault_write_with_aidefence": true,
+      "fail_closed_if_aidefence_down": true,
+      "allow_pi_ruv_io_sync": false
+    },
+    "ask_first_human_intent": {
+      "protected_paths": [
+        "specs/000-constitution.md",
+        "policy/trust.json",
+        "policy/capability-table.json",
+        "policy/rvm.manifest.toml",
+        "lean/Ring0/OuroborosKernel.lean"
+      ],
+      "requires_voice_or_s24_approval": true,
+      "requires_signed_diff_digest": true,
+      "allow_destructive_shell": false,
+      "allow_hardware_flash": false
+    }
+  },
+  "evaluator_isolation": {
+    "path": "~/.ouroboros-eval-isolated",
+    "agent_read": false,
+    "agent_write": false
+  }
+}
+
