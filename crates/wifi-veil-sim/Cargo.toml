@@ -1,0 +1,11 @@
+[package]
+name = "wifi-veil-sim"
+version = "0.0.0"
+edition = "2021"
+description = "SYNTHETIC / L0 simulation stub. Does NOT drive radios, read OS entropy, or emit RF. never jamming."
+publish = false
+
+[workspace]
+
+[lib]
+path = "src/lib.rs"

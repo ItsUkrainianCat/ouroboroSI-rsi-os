@@ -1,0 +1,14 @@
+{
+  "$comment": "PROPOSED SCHEMA — least-privilege capability grants enforced by gateway & PreToolUse hooks.",
+  "schema_version": 1,
+  "capabilities": {
+    "context-mode.execute": { "ring": 0, "sandbox": "gvisor", "timeout_ms": 30000, "network": false },
+    "obsidian-brain.search": { "ring": 1, "bind": "127.0.0.1:9876", "authority": "evidence_only" },
+    "fact-engine.get": { "ring": 1, "status": "UNVERIFIED_STUB", "authority": "evidence_only" },
+    "rea-re.inspect": { "ring": 2, "mode": "read_only", "requires_line_citations": true },
+    "ai-scientist.run": { "ring": 2, "sandbox": "firecracker", "pid_isolated": true, "network": false },
+    "esp32.flash": { "ring": 3, "http_allowed": false, "requires_human_intent": true },
+    "fpga.flash": { "ring": 3, "requires_verilator_pass": true, "requires_human_intent": true }
+  }
+}
+

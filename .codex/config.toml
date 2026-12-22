@@ -1,0 +1,12 @@
+# .codex/config.toml — OpenAI Codex CLI configuration
+project_doc_max_bytes = 32768
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = false
+writable_roots = ["."]
+
+[features]
+unified_exec = true
+

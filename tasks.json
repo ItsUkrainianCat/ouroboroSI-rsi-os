@@ -1,0 +1,93 @@
+{
+  "schema": "ouroboros-tasks-v1",
+  "repo": "ItsUkrainianCat/ouroboroSI-rsi-os",
+  "updated_utc": "2026-12-22",
+  "governance": "model_proposes_harness_decides_humans_gate",
+  "active_task_id": "P0-HOOKS",
+  "tasks": [
+    {
+      "id": "P0-CONTEXT",
+      "phase": 0,
+      "title": "Stand up public context-engineering repository",
+      "status": "done",
+      "paths": ["AGENTS.md", "STATUS.md", "NEXT_STEPS.md", "docs/HANDOFF.md"]
+    },
+    {
+      "id": "P0-CI",
+      "phase": 0,
+      "title": "Markdown link check, lint, shellcheck, honesty guard",
+      "status": "done",
+      "paths": ["scripts/ci.sh", "scripts/ci-guard.sh", ".github/workflows/ci.yml"]
+    },
+    {
+      "id": "P0-HOOKS",
+      "phase": 0,
+      "title": "Configure host permission hooks mirroring policy stubs",
+      "status": "todo",
+      "paths": ["policy/trust.json", "policy/capability-table.json"]
+    },
+    {
+      "id": "P0-EVAL-ISOLATION",
+      "phase": 0,
+      "title": "Provision isolated evaluator outside the agent workspace",
+      "status": "todo",
+      "paths": ["docs/EVAL_PROTOCOL.md"]
+    },
+    {
+      "id": "P0-LEAN-LOCAL",
+      "phase": 0,
+      "title": "Build Lean kernel stub with lake build --wfail when toolchain exists",
+      "status": "todo",
+      "paths": ["lean/Ring0/OuroborosKernel.lean"]
+    },
+    {
+      "id": "P1-METAHARNESS",
+      "phase": 1,
+      "title": "Scaffold MetaHarness workspace and schema-checked scoring",
+      "status": "todo",
+      "paths": ["harness/hosts"]
+    },
+    {
+      "id": "P1-RECEIPTS",
+      "phase": 1,
+      "title": "Implement ADR-047 gates and hash-chained receipts",
+      "status": "todo",
+      "paths": ["crates/kernel"]
+    },
+    {
+      "id": "P2-MEMORY",
+      "phase": 2,
+      "title": "Quad-tier memory with fail-closed screening",
+      "status": "todo",
+      "paths": ["docs/MEMORY_ARCHITECTURE.md"]
+    },
+    {
+      "id": "P3-EVOLUTION",
+      "phase": 3,
+      "title": "Bounded evolution with FORGE-RLM evaluation rules",
+      "status": "todo",
+      "paths": ["docs/FORGE_RLM.md", "docs/EVAL_PROTOCOL.md"]
+    },
+    {
+      "id": "P4-LEAN",
+      "phase": 4,
+      "title": "Lean 4 proof-carrying kernel pipeline",
+      "status": "todo",
+      "paths": ["docs/FORMAL_VERIFICATION.md"]
+    },
+    {
+      "id": "P5-INFERENCE",
+      "phase": 5,
+      "title": "Inference-native out-of-band syscall path",
+      "status": "todo",
+      "paths": ["engine/vllm_kernel_hook.py"]
+    },
+    {
+      "id": "P6-HARDWARE-HCI",
+      "phase": 6,
+      "title": "Hardware simulation, DSL, and HCI target specs",
+      "status": "todo",
+      "paths": ["docs/HARDWARE_AND_ASSEMBLY.md", "docs/HCI_AND_EDGE.md"]
+    }
+  ]
+}

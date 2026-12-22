@@ -1,0 +1,6 @@
+---
+description: Core invariants for ouroboros-rsi-os across all edits
+alwaysApply: true
+---
+Follow `/AGENTS.md` and `/specs/000-constitution.md`. Always disambiguate `REA-RE` vs `REA-Evo`, enforce `SYNTHETIC` vs `LIVE` provenance, keep evaluator paths isolated, target stateless MCP `2026-07-28` + A2A v1.0 + AG-UI (never IBM ACP), and report `unknown` when evidence is missing.
+

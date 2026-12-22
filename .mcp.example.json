@@ -1,0 +1,33 @@
+{
+  "schema": "mcp-2026-07-28-stateless",
+  "defaultPolicy": "deny",
+  "mcpServers": {
+    "context-mode": {
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "context-mode"],
+      "enabled": true,
+      "timeoutMs": 30000
+    },
+    "obsidian-brain": {
+      "transport": "streamable-http",
+      "url": "http://127.0.0.1:9876",
+      "enabled": false,
+      "notes": "Requires systemd IPAddressDeny=any + IPAddressAllow=127.0.0.0/8"
+    },
+    "fact-engine": {
+      "transport": "stdio",
+      "command": "node",
+      "args": ["servers/fact-engine/dist/index.js"],
+      "enabled": false,
+      "notes": "UNVERIFIED local interface stub — implement before enabling"
+    },
+    "rea-re": {
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "rea"],
+      "enabled": false,
+      "notes": "Reverse Engineer Anything (morluto/rea) read-only inspection scope"
+    }
+  }
+}

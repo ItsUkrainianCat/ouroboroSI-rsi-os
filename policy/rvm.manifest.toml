@@ -1,0 +1,17 @@
+# policy/rvm.manifest.toml — PROPOSED manifest for @metaharness/host-rvm (AArch64 bare-metal target)
+schema_version = 1
+target_arch = "aarch64"
+headless_ci_supported = false
+
+[isolation]
+enforce_w_xor_x = true
+allow_rwx_text_pages = false
+allow_raw_in_place_patching = false
+module_swap_mode = "dlopen_versioned_so"
+
+[governance]
+trust_policy = "policy/trust.json"
+capability_table = "policy/capability-table.json"
+require_ed25519_witness = true
+require_spdx_2_3_sbom = true
+

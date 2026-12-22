@@ -1,0 +1,42 @@
+# ouroboroSI-rsi-os
+
+> Governed, local-first, model-pluggable RSI-adjacent agentic OS and harness spanning four tracks: 4-ring live OS (`@metaharness`), Lean 4 `v4.32.0` proof-carrying kernel, RISC-V FPGA/assembly/`REA-Evo` DSL pipeline, and vLLM/SGLang inference-native engine.
+
+## Context Entry & Governance
+- [AGENTS.md](AGENTS.md): Canonical cross-tool build commands, repo map, and Always/Ask-First/Never boundaries.
+- [STATUS.md](STATUS.md): Current phase, done/not-done, and how to update progress.
+- [NEXT_STEPS.md](NEXT_STEPS.md): Ordered pickup tasks for the next agent.
+- [tasks.json](tasks.json): Machine-readable task list.
+- [Constitution](specs/000-constitution.md): Immutable safety invariants, provenance state machine, evaluator isolation, and human intent binding.
+- [Requirements](specs/requirements.md): EARS-formatted functional and non-functional requirements across all four OS tracks.
+- [System Design](specs/design.md): Cross-ring interfaces, state machines, C-FFI, and protocol bindings.
+- [Build Tasks](specs/tasks.md): Phased two-level implementation roadmap for swarm execution.
+- [Handoff](docs/HANDOFF.md): Current state, active task, commands run, and cross-model session continuity.
+- [RLM handoff](docs/RLM_HANDOFF.md): Recursive context continuation protocol adapted from FORGE-RLM.
+- [FORGE-RLM map](docs/FORGE_RLM.md): How FORGE-RLM concepts plug in, with credit and non-goals.
+
+## Architecture & Subsystem Specs
+- [Architecture](docs/ARCHITECTURE.md): Rings 0–3 microkernel, ADR-047 4-gate utility invariant, and live hot-swap lifecycle.
+- [Research Ledger](docs/RESEARCH_LEDGER.md): Historical (1965–2024) and 2025–2026 SOTA RSI/ASI matrix and RI-vs-RSI criteria.
+- [Formal Verification](docs/FORMAL_VERIFICATION.md): Lean 4 `v4.32.0`, Aeneas/Charon, Verus/Kani, seL4 lessons, Pantograph, Axle, `h1`, and 5 trust assumptions.
+- [Inference OS](docs/INFERENCE_OS.md): `leanvllm`, vLLM V1/V2 `LogitsProcessor` API, SGLang RadixAttention/HiCache, Mooncake, LMCache, EAGLE-3, BitNet b1.58.
+- [REA Language & Model](docs/REA_LANGUAGE_AND_MODEL.md): `REA-RE` vs `REA-Evo`, model pruning/folding/quantization, e-graphs/EquiForge, KERNELSHIFT, and DSL transmutation.
+- [Hardware & Assembly](docs/HARDWARE_AND_ASSEMBLY.md): Intel SDM safe hot-patching, Lean Assembly, RISC-V Rocket/Ibex/BOOM, Chisel 6, Yosys/NextPNR/Verilator.
+- [Memory Architecture](docs/MEMORY_ARCHITECTURE.md): Quad-tier `~/Vault-Root/` plus Titans, Nested Learning, A-MEM, Letta, Graphiti, and `@metaharness/field-memory`.
+- [Protocols & Interop](docs/PROTOCOLS_AND_INTEROP.md): Stateless MCP `2026-07-28`, A2A v1.0, retired ACP warning, AG-UI, AGNTCY, and OpenBot/AI-Scientist-v2 wrappers.
+- [Safety & Alignment](docs/SAFETY_AND_ALIGNMENT.md): Reward hacking defenses, CMU RET monitor, frozen-epoch evaluation, and sandbox least-authority curve.
+- [Supply Chain](docs/SUPPLY_CHAIN.md): SLSA L1–L3, in-toto 3.1.0, Sigstore, SPDX-2.3 SBOM, Ed25519 witnesses, and intent binding.
+- [HCI & Edge](docs/HCI_AND_EDGE.md): Bluefin OS TUI, Galaxy S24 KWGT/Tasker "Rule of 1", Whisper/TTS Brain Buddy, RSS pipeline, and `SYNTHETIC/L0` `wifi-veil`.
+- [Model Adapters](docs/MODEL_ADAPTERS.md): Plugging Claude, Codex/GPT, Gemini, DeepSeek, Qwen, or local vLLM/SGLang into builder and runtime loops.
+- [Build Runbook](docs/BUILD_RUNBOOK.md): Verification matrix, CI checks, rollback runbook, and `harness` vs `metaharness` score branching.
+- [Eval Protocol](docs/EVAL_PROTOCOL.md): Epoch-frozen evaluation, held-out families, and promotion card schema.
+- [ADR Index](docs/adrs/INDEX.md): Key architectural decision records ADR-001 through ADR-012.
+- [Source integrity](docs/SOURCE_INTEGRITY.md): Notebook limitations, proposed-spec labels, and late-2026 reality checks.
+- [Sponsors](SPONSORS.md): What funding unlocks; no traction claims.
+
+## Security & Reference Code
+- [Security Policy](SECURITY.md): OWASP LLM01:2026 indirect prompt injection, dual-LLM quarantine, and token hygiene.
+- [Kernel Spec Stub](lean/Ring0/OuroborosKernel.lean): Proof-carrying live-patch invariants in Lean 4.
+- [vLLM Hook Stub](engine/vllm_kernel_hook.py): V1-compatible `LogitsProcessor` shim with out-of-band execution.
+- [Live Swap Script](scripts/ouroboros_live_swap.sh): Hardened transactional hot-swap gate with backup and rollback.
+
